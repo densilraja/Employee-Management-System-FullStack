@@ -115,8 +115,8 @@ Update application.properties:
 
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/employee_db
-spring.datasource.username=root
-spring.datasource.password=yourpassword
+spring.datasource.username=${DB_USERNAME:root}
+spring.datasource.password=${DB_PASSWORD}
 ```
 
 ---
